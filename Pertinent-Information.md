@@ -13,7 +13,7 @@ If the recent pandemic has taught us anything, it is that its not always safe to
 |1|What is the size of the bot?|	The size of the bot should be 2ft x 2ft x 2ft|			||Y |
 |2|	What is the rate of step climbing?|	The bot should be able to climb 1 step per minute|	|	|	Y|
 |3|	What is the range of the size of the step that the bot has to climb?|	It should be 15-20cm.|	|	|	Y|
-|4|	What is the budget of the step climbing bot?|	The budget of the bot is 3000Rs.|	|		|Y |
+|4|	What is the budget of the step climbing bot?|	The budget of the bot is Rs.3,000/-|	|		|Y |
 |5|	Should the bot be compatible with every surface?|	Yes, it should be able to climb on all terrains.|	|Y|	|	
 |6|	Should it also be able to climb down the stairs?|	Yes, it should be able to climb down the stairs as well.|	|Y|	|	
 |7|	Should the bot be able to carry something?|	Yes, the bot should be able to carry things.|	Y|	|	|
