@@ -25,8 +25,8 @@ If the recent pandemic has taught us anything, it is that its not always safe to
 |13|	Should it be able to detect obstacles on its path?|	Yes, it should detect obstacles.|	Y||	|	
 |14|	Should it detect the presence and absence of objects placed on it?|	Yes, it should detect the presence and absence of the objects.|Y	|	|	|
 # Problem Definition:
-Design a user controlled step climbing bot which is capable of climbing at 1 step per minute with proportions no more than 2ft x 2ft x 2ft.The height of the stair might be anything between 15-20 cms. The bot should travel unidirectionally and  should detect any obstacles in the path. The bot should climb on all terrain surfaces and should display the number of steps climbed.
-The bot should detect the presence and absence of object placed on it and the maximum weight it can carry is 100 gm. The price of the bot should not exceed more than Rs3000/- and should function for 3 hours continuously.
+Design a bot that is controlled by the user, which is capable of climbing down and up, a step per minute with proportions no more than 2ft x 2ft x 2ft. The height of the stair should be between 15-20 cm. The bot should travel unidirectionally and detect any obstacles in its path, if any obstacles are found it should indicate the user. The bot should climb on all-terrain surfaces and should display the number of steps climbed. In case the bot get tilted, it should stop functioning and indicate the user.
+It should detect the presence and absence of object placed on it and the maximum weight it can carry is 100 gm. The price of the bot should not exceed more than Rs3000/- and should function for 3 hours continuously.
 
 |SI No.|Observations|Resource|Components|
 |------|------------|--------|----------|
