@@ -1,5 +1,11 @@
+# Engineering Exploration
+Engineering exploration is a course which will help us to solve problems through engineering solutions and designs. It will help us to use our engineering knowledge in real life application.
+
 # Introduction:
-  Engineering exploration is a course which will help us to solve problems through engineering solutions and designs. It will help us to use our engineering knowledge in real life application.
+If the recent pandemic has taught us anything, it is that its not always safe to rely on human beings to perform certain tasks. One such task is to carry and deliver object up and down the stairs. If this task is automated, then it will solve several hurdles. The step climbing bots have very little human contact which is better because there is no chance of contamination and it is hygienic. This also reduces human labour and effort required to carry objects up the stairs. This step climbing bots will be able to climb on slippery surfaces which is very risky for people to walk on and thus it will prevent injuries. This device will help old people and people with frail health as they themselves can carry objects up the stairs. It will also be helpful in factories to carry objects and goods up and down the stairs.
+![Step Climbing Bot](https://www.google.com/url?sa=i&url=https%3A%2F%2Fhackaday.com%2F2017%2F08%2F12%2Fsimple-step-climbing-robot-climbs-like-its-on-mars%2F&psig=AOvVaw1VLar4sSlNN6hXSAnKZW4e&ust=1652773289738000&source=images&cd=vfe&ved=0CAwQjRxqFwoTCJDCwrnC4_cCFQAAAAAdAAAAABAJ)  
+
+
 # Need Statement: Step climbing bot
 # 
 |SI No.|Questions|	Answers	|Objective|	Function|	Constraint|
