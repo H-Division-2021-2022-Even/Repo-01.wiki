@@ -7,7 +7,7 @@ If the recent pandemic has taught us anything, it is that its not always safe to
 
 
 # Need Statement: Step climbing bot
-# 
+# Questionaire
 |SI No.|Questions|	Answers	|Objective|	Function|	Constraint|
 |------|---------|--------------|--------|--------------|-----------------|
 |1|What is the size of the bot?|	The size of the bot should be 2ft x 2ft x 2ft|			||Y |
