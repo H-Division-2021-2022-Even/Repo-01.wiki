@@ -45,6 +45,21 @@ If the recent pandemic has taught us anything, it is that its not always safe to
 ## Problem definition version 1.1 :-
 Design a bot that is a user-controlled step climbing bot. It should be able to deliver the things. The bot should detect the obstacles on its path. It should be able to count the number of steps climbing. The bot should detect the presence and absence of the object placed on it. 
 
+## 1.2 Identify Constraints
+  Table 4: Identified Constraints
+|Sl.no|Constraints|
+|-----|-----------|
+|01|The size of the bot should be 2ft x 2ft x 2ft|
+|02|The bot should be able to climb 1 step per minute|
+|03|It should be 15-20cm.|
+|04|The budget of the bot is Rs.3,000/-|
+|05|The step bot should be able to function continuously for 3 hours.|
+|06|The bot should carry a maximum weight of 100 gm|
+
+## Problem Definition 1.2 :-
+Design a bot that is a user-controlled step climbing bot. It should be able to deliver the things. The bot should detect the obstacles on its path. It should be able to count the number of steps climbing. The bot should detect the presence and absence of the object placed on it. The bot should climb at 1 step per minute with proportions no more than 2ft x 2ft x 2ft.The bot should be able to climb 1 step per minute, The maximum weight the bot should carry is 100 gm. The height of the stair should be between 15-20 cm. The price of the bot should not exceed more than Rs3000/- and should function for 3 hours continuously.
+
+
 ## Establish Functions
    Table 4: identified Functions
 |Sl.no|Functions|
