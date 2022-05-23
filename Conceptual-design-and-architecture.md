@@ -9,6 +9,9 @@ Table 1: List of all identified functions
 |05|Any obstacle in the path of the bot should be detected|
 |06|The bot should stop its motion whenever any obstacle is detected|
 |07|The bot should stop its motion when it topples from the stair|
+
+## Function tree
+
 ## Sub Systems Identified
 1-Motion system of the bot
 
