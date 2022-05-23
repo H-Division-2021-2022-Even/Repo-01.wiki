@@ -15,11 +15,6 @@ Table 1: List of all identified functions
 
 
 ## Sub Systems Identified
-1-Motion system of the bot
-
-2-Detection system of the bot
-
-3-Interface and indication system of the bot.
 
 ## Function tree
 
