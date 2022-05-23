@@ -11,6 +11,8 @@ Table 1: List of all identified functions
 |07|The bot should stop its motion when it topples from the stair|
 
 ## Function tree
+![function tree](https://user-images.githubusercontent.com/105345345/169771023-ee5c7260-1fab-47ff-a672-e883303d46df.png)
+
 
 ## Sub Systems Identified
 1-Motion system of the bot
