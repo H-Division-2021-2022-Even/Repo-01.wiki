@@ -1,3 +1,7 @@
+# NEED STATEMENT:
+In the apartment there is a need for a step climbing bot to deliver objects up and down the stairs in order 
+to reduce the human effort.
+
 # Engineering Exploration
 Engineering exploration is a course which will help us to solve problems through engineering solutions and designs. It will help us to use our engineering knowledge in real life application.
 
@@ -10,7 +14,7 @@ If the recent pandemic has taught us anything, it is that its not always safe to
 ![Massachusetts-Institute-of-Technologies-Introduces-the-Blind-CHEETAH-3-Robot](https://user-images.githubusercontent.com/105168671/169212673-33640f6d-366d-470c-ac0d-279507783f93.jpg)
 
 
-# Need Statement: Step climbing bot
+
 # Questionaire
 |SI No.|Questions|	Answers	|Objective|	Function|	Constraint|
 |------|---------|--------------|--------|--------------|-----------------|
@@ -41,7 +45,18 @@ If the recent pandemic has taught us anything, it is that its not always safe to
 ## Problem definition version 1.1 :-
 Design a bot that is a user-controlled step climbing bot. It should be able to deliver the things. The bot should detect the obstacles on its path. It should be able to count the number of steps climbing. The bot should detect the presence and absence of the object placed on it. 
 
-# Problem Definition:
+## Establish Functions
+   Table 4: identified Functions
+|Sl.no|Functions|
+|-----|---------|
+|01|Ascending and descending stairs|
+|02|Object detection|
+|03|Obstacle detection|
+|03|Counting and displaying number of steps|
+|04|Should stop its motion when it topples|
+|05|It should be user controlled|
+
+ ## Problem Definition version 1.3:
 Design a bot that is controlled by the user, which is capable of climbing down and up. The bot should climb on all-terrain surfaces. The bot should climb at 1 step per minute with proportions no more than 2ft x 2ft x 2ft. It should detect and indicate the presence and absence of object placed on it. The maximum weight the bot should carry is 100 gm. The height of the stair should be between 15-20 cm. The bot should travel unidirectionally and detect any obstacles in its path, if any obstacles are found the bot should indicate the user. The bot should display the number of steps climbed. In case the bot get tilted, it should stop functioning and indicate the user. The price of the bot should not exceed more than Rs3000/- and should function for 3 hours continuously.
 
 |SI No.|Observations|Resource|Components|
