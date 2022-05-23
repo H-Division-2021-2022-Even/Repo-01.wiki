@@ -28,6 +28,19 @@ If the recent pandemic has taught us anything, it is that its not always safe to
 |12|	What will be the maximum weight of the object that the bot has to carry?|	The bot should carry a maximum weight of 100 gm|	|	|	Y|
 |13|	Should it be able to detect obstacles on its path?|	Yes, it should detect obstacles.|	Y||	|	
 |14|	Should it detect the presence and absence of objects placed on it?|	Yes, it should detect the presence and absence of the objects.|Y	|	|	|
+
+1.3 Identifying Client's Objectives
+|sr.no|Objectives|
+|-----|----------|
+|01| Delivering the things|
+|02| count the number of steps climbing|
+|03| Automatic or user controller|
+|04| Detection of obstacles|
+|05| Detection of the presence and absence of the object placed on it| 
+
+Problem definition version 1.1 :-
+Design a bot that is a user-controlled step climbing bot. It should be able to deliver the things. The bot should detect the obstacles on its path. It should be able to count the number of steps climbing. The bot should detect the presence and absence of the object placed on it. 
+
 # Problem Definition:
 Design a bot that is controlled by the user, which is capable of climbing down and up. The bot should climb on all-terrain surfaces. The bot should climb at 1 step per minute with proportions no more than 2ft x 2ft x 2ft. It should detect and indicate the presence and absence of object placed on it. The maximum weight the bot should carry is 100 gm. The height of the stair should be between 15-20 cm. The bot should travel unidirectionally and detect any obstacles in its path, if any obstacles are found the bot should indicate the user. The bot should display the number of steps climbed. In case the bot get tilted, it should stop functioning and indicate the user. The price of the bot should not exceed more than Rs3000/- and should function for 3 hours continuously.
 
