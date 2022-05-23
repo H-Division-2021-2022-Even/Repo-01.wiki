@@ -29,8 +29,8 @@ If the recent pandemic has taught us anything, it is that its not always safe to
 |13|	Should it be able to detect obstacles on its path?|	Yes, it should detect obstacles.|	Y||	|	
 |14|	Should it detect the presence and absence of objects placed on it?|	Yes, it should detect the presence and absence of the objects.|Y	|	|	|
 
-1.3 Identifying Client's Objectives
-|sr.no|Objectives|
+## 1.3 Identifying Client's Objectives
+|sl.no|Objectives|
 |-----|----------|
 |01| Delivering the things|
 |02| count the number of steps climbing|
@@ -38,7 +38,7 @@ If the recent pandemic has taught us anything, it is that its not always safe to
 |04| Detection of obstacles|
 |05| Detection of the presence and absence of the object placed on it| 
 
-Problem definition version 1.1 :-
+## Problem definition version 1.1 :-
 Design a bot that is a user-controlled step climbing bot. It should be able to deliver the things. The bot should detect the obstacles on its path. It should be able to count the number of steps climbing. The bot should detect the presence and absence of the object placed on it. 
 
 # Problem Definition:
