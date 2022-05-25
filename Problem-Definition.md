@@ -19,6 +19,15 @@
 |13|	Should it be able to detect obstacles on its path?|	Yes, it should detect obstacles.|	Y||	|	
 |14|	Should it detect the presence and absence of objects placed on it?|	Yes, it should detect the presence and absence of the objects.|Y	|	|	|
 
+##  Basic survey and requirements
+| SI No|Observation from surveys|Requirements|
+|---------|------------------------|------------|
+|1|Material|It should not be heavy and should be able to endure stress|
+|2|Weight|It should be compact and easily portable|
+|3|Mode of operation|It should be user controlled and not too complex to operate|
+|4|Cost|The bot should be built with minimum budget|
+|5|Terrains|The bot should be able to move on wet and irregular surfaces smoothly|
+
 ## 1.3 Identifying Client's Objectives
 |sl.no|Objectives|
 |-----|----------|
