@@ -15,64 +15,6 @@ If the recent pandemic has taught us anything, it is that its not always safe to
 
 
 
-# Questionaire
-|SI No.|Questions|	Answers	|Objective|	Function|	Constraint|
-|------|---------|--------------|--------|--------------|-----------------|
-|1|What is the size of the bot?|	The size of the bot should be 2ft x 2ft x 2ft|			||Y |
-|2|	What is the rate of step climbing?|	The bot should be able to climb 1 step per minute|	|	|	Y|
-|3|	What is the range of the size of the step that the bot has to climb?|	It should be 15-20cm.|	|	|	Y|
-|4|	What is the budget of the step climbing bot?|	The budget of the bot is Rs.3,000/-|	|		|Y |
-|5|	Should the bot be compatible with every surface?|	Yes, it should be able to climb on all terrains.|	|Y|	|	
-|6|	Should it also be able to climb down the stairs?|	Yes, it should be able to climb down the stairs as well.|	|Y|	|	
-|7|	Should the bot be able to carry something?|	Yes, the bot should be able to carry things.|	Y|	|	|
-|8|	Should the bot count the number of steps climbed?|	Yes,the bot should count the number of steps climbed.|	Y||	|	
-|9|	Should the bot be automatic or user controlled?|	It should be user controlled.|	Y||	|	
-|10|	Should the movement of the step climbing bot be unidirectional?|	Yes, the movement of the step bot should be unidirectional.|	|Y|	|	
-|11|	How long should the step bot function?|	The step bot should be able to function continuously for 3 hours.|	||Y	|	
-|12|	What will be the maximum weight of the object that the bot has to carry?|	The bot should carry a maximum weight of 100 gm|	|	|	Y|
-|13|	Should it be able to detect obstacles on its path?|	Yes, it should detect obstacles.|	Y||	|	
-|14|	Should it detect the presence and absence of objects placed on it?|	Yes, it should detect the presence and absence of the objects.|Y	|	|	|
-
-## 1.3 Identifying Client's Objectives
-|sl.no|Objectives|
-|-----|----------|
-|01| Delivering the things|
-|02| count the number of steps climbing|
-|03| Automatic or user controller|
-|04| Detection of obstacles|
-|05| Detection of the presence and absence of the object placed on it| 
-
-## Problem definition version 1.1 :-
-Design a bot that is a user-controlled step climbing bot. It should be able to deliver the things. The bot should detect the obstacles on its path. It should be able to count the number of steps climbing. The bot should detect the presence and absence of the object placed on it. 
-
-## 1.2 Identify Constraints
-  Table 4: Identified Constraints
-|Sl.no|Constraints|
-|-----|-----------|
-|01|The size of the bot should be 2ft x 2ft x 2ft|
-|02|The bot should be able to climb 1 step per minute|
-|03|It should be 15-20cm.|
-|04|The budget of the bot is Rs.3,000/-|
-|05|The step bot should be able to function continuously for 3 hours.|
-|06|The bot should carry a maximum weight of 100 gm|
-
-## Problem Definition 1.2 :-
-Design a bot that is a user-controlled step climbing bot. It should be able to deliver the things. The bot should detect the obstacles on its path. It should be able to count the number of steps climbing. The bot should detect the presence and absence of the object placed on it. The bot should climb at 1 step per minute with proportions no more than 2ft x 2ft x 2ft.The bot should be able to climb 1 step per minute, The maximum weight the bot should carry is 100 gm. The height of the stair should be between 15-20 cm. The price of the bot should not exceed more than Rs3000/- and should function for 3 hours continuously.
-
-
-## Establish Functions
-   Table 4: identified Functions
-|Sl.no|Functions|
-|-----|---------|
-|01|Ascending and descending stairs|
-|02|Object detection|
-|03|Obstacle detection|
-|03|Counting and displaying number of steps|
-|04|Should stop its motion when it topples|
-|05|It should be user controlled|
-
- ## Problem Definition version 1.3:
-Design a bot that is controlled by the user, which is capable of climbing down and up. The bot should climb on all-terrain surfaces. The bot should climb at 1 step per minute with proportions no more than 2ft x 2ft x 2ft. It should detect and indicate the presence and absence of object placed on it. The maximum weight the bot should carry is 100 gm. The height of the stair should be between 15-20 cm. The bot should travel unidirectionally and detect any obstacles in its path, if any obstacles are found the bot should indicate the user. The bot should display the number of steps climbed. In case the bot get tilted, it should stop functioning and indicate the user. The price of the bot should not exceed more than Rs3000/- and should function for 3 hours continuously.
 
 |SI No.|Observations|Resource|Components|
 |------|------------|--------|----------|
@@ -80,5 +22,22 @@ Design a bot that is controlled by the user, which is capable of climbing down a
 |2|Triwheel mechanism|https://www.youtube.com/watch?v=jhKRoEsaNLo|DC motors,Arduino|
 |3|conveyor belt mechanism|https://www.youtube.com/watch?v=VoqLz2RHDR0|DC motors,Servo motors,Arduino|
 |4|elevator mechanism|https://www.youtube.com/watch?v=Yq45cpfJgtc&t=34s|DC motors,Stepper motors,Arduino,Xbee|
+
+# Components
+|SI No.|Components|Explaination|
+|------|----------|------------|
+|1|Arduino ![arduino](https://user-images.githubusercontent.com/105197869/170349770-0b416001-ff61-4243-be8e-23fcce648ec4.jpg)|Arduino is an open-source electronics platform based on easy-to-use hardware and software. Arduino boards are able to read inputs - light on a sensor, a finger on a button, or a Twitter message - and turn it into an output - activating a motor, turning on an LED, publishing something online|
+|2|DC Motor ![dc motor](https://user-images.githubusercontent.com/105197869/170350031-7e723ebc-c59e-4aa2-967a-974e4641b2bf.jpg)|A direct current (DC) motor is a type of electric machine that converts electrical energy into mechanical energy. DC motors take electrical power through direct current, and convert this energy into mechanical rotation.|
+|3|IR Sensor![ir github](https://user-images.githubusercontent.com/105197869/170351755-5f0cb94c-3c65-4772-8cca-b112dc5b539b.jpg)|An infrared sensor is an electronic device, that emits in order to sense some aspects of the surroundings. An IR sensor can measure the heat of an object as well as detects the motion.|
+|4|tilt switch![tilt switch](https://user-images.githubusercontent.com/105197869/170352677-1e83aa4f-67a2-40b9-beef-a2ffd2a7f3d6.jpg)|Tilt switch is a device used for measuring the tilt of an object in multiple axes with reference to an absolute level plane.|
+|5|breadboard ![breadbrd](https://user-images.githubusercontent.com/105197869/170353066-d466f23f-4918-4110-9dad-07eaaf71a3e2.jpg)|A breadboard is a simple device designed to let you create circuits without the need for soldering and also gives you the ability to connect electronic devices to these circuits.|
+|6|wheel ![wheel](https://user-images.githubusercontent.com/105197869/170353304-dc6d8404-c7f4-4a48-924b-a8587802d817.jpg)|Two sets of wheels are required to make sure that the bot moves smoothly and maintains its balance.|
+|7|Servo motor ![servo motor](https://user-images.githubusercontent.com/105197869/170353633-cd41b887-3eb6-439c-97cc-e57164cb866a.jpg)|A servo motor is a rotary actuator that allows for precise control of angular position.|
+
+
+
+
+
+
 
 
