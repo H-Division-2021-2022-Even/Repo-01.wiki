@@ -21,11 +21,14 @@ Table 1: List of all identified functions
 ## Establishing Means –Morphological Chart
 
 ## Concept Generation
-### Concept 1
+### Concept 1: Rocker bogie mechanism
+![rocker](https://user-images.githubusercontent.com/105032267/170305696-509d0410-ada6-46fa-b8eb-5af3d4a8d604.jpeg)
 
+### Concept 2: Tri-wheel mechanism 
+![triwheel](https://user-images.githubusercontent.com/105032267/170307082-0643fad4-e29e-4726-867f-ca69c42b9e9a.jpeg)
 
-### Concept 2
+### Concept 3: conveyor belt mechanism 
+![conveyor](https://user-images.githubusercontent.com/105032267/170307164-5b4f76cf-61c1-4dcf-8fc9-b6ab06cbc71e.jpeg)
 
-### Concept 3
-
-### Concept 4
+### Concept 4: Elevator mechanism
+![elevator](https://user-images.githubusercontent.com/105032267/170307224-2ad7b3f9-996f-44ae-abcd-ef161dcaa298.jpeg)
