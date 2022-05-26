@@ -17,7 +17,7 @@
 |11|	How long should the step bot function?|	The step bot should be able to function continuously for 3 hours.|	||Y	|	
 |12|	What will be the maximum weight of the object that the bot has to carry?|	The bot should carry a maximum weight of 100 gm|	|	|	Y|
 |13|	Should it be able to detect obstacles on its path?|	Yes, it should detect obstacles.|	Y||	|	
-|14|	Should it detect the presence and absence of objects placed on it?|	Yes, it should detect the presence and absence of the objects.|Y	|	|	|
+|14|	Should it detect the presence of objects placed on it?|	Yes, it should detect the presence and absence of the objects.|Y	|	|	|
 
 ##  Basic survey and requirements
 | SI No|Observation from surveys|Requirements|
