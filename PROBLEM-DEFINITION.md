@@ -33,7 +33,7 @@
 |-----|----------|
 |01| Delivering the things|
 |02| count the number of steps climbing|
-|03| Automatic or user controller|
+|03| User controlled|
 |04| Detection of obstacles|
 |05| Detection of the presence and absence of the object placed on it| 
 
@@ -69,4 +69,4 @@ Design a bot that is a user-controlled step climbing bot. It should be able to d
 |05|It should be user controlled|
 
  ## Problem Definition version 1.3:
-Design a bot that is controlled by the user, which is capable of climbing down and up. The bot should climb on all-terrain surfaces. The bot should climb at 1 step per minute with proportions no more than 2ft x 2ft x 2ft. It should detect and indicate the presence and absence of object placed on it. The maximum weight the bot should carry is 100 gm. The height of the stair should be between 15-20 cm. The bot should travel unidirectionally and detect any obstacles in its path, if any obstacles are found the bot should indicate the user. The bot should display the number of steps climbed. In case the bot get tilted, it should stop functioning and indicate the user. The price of the bot should not exceed more than Rs3000/- and should function for 3 hours continuously.
+Design a bot that is controlled by the user, which is capable of climbing up and down the steps. Design a bot that is controlled by the user, which is capable of climbing up and down the steps. The bot should climb on all-terrain surfaces. The bot should climb at 1 step per minute with proportions no more than 2ft x 2ft x 2ft. It should detect and indicate the presence of object placed on it. The maximum weight the bot should carry is 100 gm. The height of the stair should be between 15-20 cm. The bot should travel unidirectionally and detect any obstacles in its path, if any obstacles are found the bot should indicate the user. The bot should display the number of steps climbed. In case the bot get tilted, it should stop functioning and indicate the user. The price of the bot should not exceed more than Rs3000/- and should function for 3 hours continuously. The bot should climb on all-terrain surfaces. The bot should climb at 1 step per minute with proportions no more than 2ft x 2ft x 2ft. It should detect and indicate the presence and absence of object placed on it. The maximum weight the bot should carry is 100 gm. The height of the stair should be between 15-20 cm. The bot should travel unidirectionally and detect any obstacles in its path, if any obstacles are found the bot should indicate the user. The bot should display the number of steps climbed. In case the bot get tilted, it should stop functioning and indicate the user. The price of the bot should not exceed more than Rs3000/- and should function for 3 hours continuously.
