@@ -62,3 +62,27 @@ Table 1: List of all identified functions
 |Positve score| |0|5|28|35|
 |Negative score| |0|-39|14|9|
 |Total score| |0|-34|14|26|
+
+## Interaction Details
+
+|_Subsystem 1_|Subsystem 2|Subsystem 3|
+|---------------|-----------|-----------|
+|_Obstacle unit_|Object unit|Motion unit|
+|_Spatial_|--|--|
+|_Data_|--|+|
+|_Material_|--|--|
+
+|_Subsystem 1_|Subsystem 2|Subsystem 3|
+|---------------|-----------|-----------|
+|_Object unit_|Obstalce unit|Motion unit|
+|_Spatial_|--|--|
+|_Data_|--|--|
+|_Material_|--|--|
+
+|_Subsystem 1_|Subsystem 2|Subsystem 3|
+|---------------|-----------|-----------|
+|_Motion unit_|Obstalce unit|object unit|
+|_Spatial_|--|--|
+|_Data_|+|--|
+|_Material_|--|--|
+
