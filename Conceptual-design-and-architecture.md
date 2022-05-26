@@ -12,6 +12,8 @@ Table 1: List of all identified functions
 
 ## Function tree
 ![function tree](https://user-images.githubusercontent.com/105345345/169771023-ee5c7260-1fab-47ff-a672-e883303d46df.png)
+## Function Clustering
+![function clustering](https://user-images.githubusercontent.com/105345345/170404556-3623d8d5-1fc4-4ae3-82ea-f972748dd3b8.png)
 
 
 ## Sub Systems Identified
