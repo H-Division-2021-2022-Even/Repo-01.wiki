@@ -36,3 +36,19 @@ Table 1: List of all identified functions
 
 ### Concept 4: Elevator mechanism
 ![elevator](https://user-images.githubusercontent.com/105032267/170307224-2ad7b3f9-996f-44ae-abcd-ef161dcaa298.jpeg)
+
+## Concept Selection
+
+###  Assign weights to the objectives
+
+|Objectives| Weights|
+|----------|--------|
+|Safety| 7|
+|Efficient method of step climbing| 9|
+|Object and obstacle detection| 8|
+|Counting number of steps climbed| 8|
+|Cost of the bot| 5|
+
+
+
+## PUGH chart
