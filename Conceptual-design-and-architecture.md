@@ -29,16 +29,16 @@ Table 1: List of all identified functions
 
 ## Concept Generation
 ### Concept 1: Rocker bogie mechanism
-![rocker](https://user-images.githubusercontent.com/105032267/170305696-509d0410-ada6-46fa-b8eb-5af3d4a8d604.jpeg)
+![rocker bogie](https://user-images.githubusercontent.com/105032267/170465912-759d035e-fdca-4059-94d3-5f8f5f0328de.jpeg)
 
 ### Concept 2: Tri-wheel mechanism 
-![triwheel](https://user-images.githubusercontent.com/105032267/170307082-0643fad4-e29e-4726-867f-ca69c42b9e9a.jpeg)
+![triwheel](https://user-images.githubusercontent.com/105032267/170465955-b4bd6866-7dd4-4f60-a018-d93fca286432.jpeg)
 
 ### Concept 3: conveyor belt mechanism 
-![conveyor](https://user-images.githubusercontent.com/105032267/170307164-5b4f76cf-61c1-4dcf-8fc9-b6ab06cbc71e.jpeg)
+![conveyor belt](https://user-images.githubusercontent.com/105032267/170466003-3108d28a-8965-4dca-8fc1-f3b82b77b764.jpeg)
 
 ### Concept 4: Elevator mechanism
-![elevator](https://user-images.githubusercontent.com/105032267/170307224-2ad7b3f9-996f-44ae-abcd-ef161dcaa298.jpeg)
+![elevator](https://user-images.githubusercontent.com/105032267/170466051-07326696-987a-402f-b8af-ee3da10476f3.jpeg)
 
 ## Concept Selection
 
