@@ -18,10 +18,11 @@ Table 1: List of all identified functions
  
 
 ## Sub Systems Identified
+1-Motion unit 
 
-## Function tree
+2-Obstacle unit
 
-## Establishing Means –Morphological Chart
+3-Object unit
 
 ## Concept Generation
 ### Concept 1: Rocker bogie mechanism
