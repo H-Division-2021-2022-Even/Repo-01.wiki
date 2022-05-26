@@ -13,9 +13,6 @@ Table 1: List of all identified functions
 ## Function tree
 ![function tree](https://user-images.githubusercontent.com/105345345/169771023-ee5c7260-1fab-47ff-a672-e883303d46df.png)
 
-## Morphological Chart
-![finaledit](https://user-images.githubusercontent.com/105197869/170347141-fa0b04d6-e5ac-4c37-87fd-d3b700a01204.png)
- 
 
 ## Sub Systems Identified
 1-Motion unit 
@@ -23,6 +20,10 @@ Table 1: List of all identified functions
 2-Obstacle unit
 
 3-Object unit
+
+## Morphological Chart
+![finaledit](https://user-images.githubusercontent.com/105197869/170347141-fa0b04d6-e5ac-4c37-87fd-d3b700a01204.png)
+
 
 ## Concept Generation
 ### Concept 1: Rocker bogie mechanism
