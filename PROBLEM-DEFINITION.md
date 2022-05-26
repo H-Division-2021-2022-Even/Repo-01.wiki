@@ -35,7 +35,7 @@
 |02| count the number of steps climbing|
 |03| User controlled|
 |04| Detection of obstacles|
-|05| Detection of the presence and absence of the object placed on it| 
+|05| Detection of the presence of the object placed on it| 
 
 ## Problem definition version 1.1 :-
 Design a bot that is a user-controlled step climbing bot. It should be able to deliver the things. The bot should detect the obstacles on its path. It should be able to count the number of steps climbing. The bot should detect the presence and absence of the object placed on it. 
