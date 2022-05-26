@@ -50,5 +50,15 @@ Table 1: List of all identified functions
 |Cost of the bot| 5|
 
 
-
 ## PUGH chart
+
+|Design objectives|Weights|Design 1|Design 2|Design 3|Design 4|
+|-----------------|-------|--------|--------|--------|--------|
+|Safety|7|Datum|--|--|+|
+|Efficient method of step climbing|9|Datum|--|+|-|
+|Object and obstacle detection|8|Datum|-|+|++
+|Counting number of steps climbed|8|Datum|-|+|++|
+|Cost of the bot|5|Datum|+|+|0|
+|Positve score| |0|5|28|35|
+|Negative score| |0|-39|14|9|
+|Total score| |0|-34|14|26|
