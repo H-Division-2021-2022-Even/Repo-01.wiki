@@ -20,7 +20,13 @@
 |Total score| |4|0|-14|33|
 
 ## 5.1 Justifications for the score given
+
 ## 5.2 Selected design
+
+Concept design 4.4.4 Lifting mechanism
+
+![elevator](https://user-images.githubusercontent.com/105032267/170855384-cb3f030c-8e54-421d-bae6-eb96c409cdba.jpeg)
+
 ## 5.3 Product architecture
 ## 5.4 Function clustering
 ![function clustering2](https://user-images.githubusercontent.com/105345345/170409091-c371f3e0-da4d-46e5-8eef-e95b4d2ebf1f.png)
