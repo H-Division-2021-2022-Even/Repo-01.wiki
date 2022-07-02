@@ -1,4 +1,4 @@
-## Motor sizing and Torque calculation
+### ## Motor sizing and Torque calculation
 ### Component details
 |Sl.no| Name of the component| Component specification| Current requirement| Qty|weight(kg)|
 |-----|----------------------|------------------------|--------------------|----|----------|
